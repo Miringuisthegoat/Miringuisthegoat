@@ -43,6 +43,20 @@ I believe the best way to learn technology is to build with it — even if that 
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
+**Machine Learning Algorithms**
+
+![Random Forest](https://img.shields.io/badge/Random_Forest-228B22?style=for-the-badge)
+![Decision Trees](https://img.shields.io/badge/Decision_Trees-2E8B57?style=for-the-badge)
+![Linear Regression](https://img.shields.io/badge/Linear_Regression-4682B4?style=for-the-badge)
+![Classification](https://img.shields.io/badge/Classification-4169E1?style=for-the-badge)
+
+**ML Libraries & Frameworks**
+
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+
 **Tools & Development Environment**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -61,6 +75,14 @@ I believe the best way to learn technology is to build with it — even if that 
 - Machine learning and data science.
 - Node.js and modern JavaScript backend development.
 - Distributed systems, Linux and infrastructure.
+
+ **Areas of Interest**
+
+- Predictive modelling
+- Data preprocessing and feature engineering
+- Supervised learning
+- Model evaluation and performance analysis
+- AI and intelligent systems
 
 ### 🚀 What I Build
 
