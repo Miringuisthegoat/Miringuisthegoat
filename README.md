@@ -1,6 +1,6 @@
 
 
-# 👨‍💻 Hey, I'm Benjamin Miring'u!
+# 👨‍💻 Hey, I'm Miringuisthegoat!
 
 *Building things, breaking things, and occasionally figuring out why they work.* ☕💻
 
