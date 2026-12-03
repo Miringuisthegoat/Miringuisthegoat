@@ -1,16 +1,81 @@
-## Hi there 👋
+# 👨‍💻 Hey, I'm Benjamin Miring'u!
 
-<!--
-**Miringuisthegoat/Miringuisthegoat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+*Building things, breaking things, and occasionally figuring out why they work.* ☕💻
 
-Here are some ideas to get you started:
+I'm a software developer and BSc Information Technology student passionate about turning ideas into functional software. I enjoy exploring how systems work behind the scenes, building useful applications, and experimenting with AI, automation, and emerging technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I believe the best way to learn technology is to build with it — even if that means spending three hours debugging a problem caused by one missing semicolon. 😅
+
+### 💫 About Me
+
+- 🎓 BSc Information Technology student at Daystar University.
+- 💻 Interested in **Software Engineering, Backend Development, and AI Engineering**.
+- 🐍 Python is my go-to language for building systems and solving problems.
+- 🌐 Interested in web technologies, APIs, databases, and application architecture.
+- 🤖 Fascinated by AI agents, RAG systems, machine learning, and intelligent automation.
+- 🛠️ I enjoy building practical solutions, from business management systems to personal productivity tools.
+- 🌱 Currently expanding my knowledge of software engineering and modern development technologies.
+- 🤝 Always open to interesting projects, collaborations, and conversations about technology.
+
+### 💻 Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Frameworks & Libraries**
+
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+
+**Databases & Backend**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+
+**Tools & Development Environment**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+### 🔭 Currently Exploring
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![AI](https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+
+- AI agents, RAG architectures and LLM integrations.
+- Machine learning and data science.
+- Node.js and modern JavaScript backend development.
+- Distributed systems, Linux and infrastructure.
+
+### 🚀 What I Build
+
+I enjoy working on projects that combine different areas of technology:
+
+- **Business Systems:** CRM platforms, fleet management and workflow automation.
+- **AI Applications:** Intelligent assistants, document retrieval and AI-powered productivity tools.
+- **Developer Tools:** Applications that improve everyday workflows and productivity.
+- **Systems & Infrastructure:** Backend services, APIs, database architecture and automation.
+
+### 💬 Developer Philosophy
+
+> "Talk is cheap. Show me the code." — Linus Torvalds
+
+*Still learning. Still building. Still wondering why it works on my machine.* 😂
+
+---
+
+⭐ Feel free to explore my repositories. There's always something cooking!
